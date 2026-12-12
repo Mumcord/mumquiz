@@ -567,23 +567,26 @@ checksum = "1d87ecb2933e8aeadb3e3a02b828fed80a7528047e68b4f424523a0981a3a084"
 
 [[package]]
 name = "mumble-client-protocol"
-version = "0.1.0"
+version = "0.4.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d8ef1445c60981edb8a9704d3b22c1e90049159a1cc250b56af2973f08586dc5"
+checksum = "c34b5f47ed19c83ee83ac1a201c1cd34c8af89576df49c07a4d91df32a2e8b0d"
 dependencies = [
  "aes",
  "base64",
  "bytes",
+ "libc",
  "prost",
  "prost-build",
  "protoc-bin-vendored",
  "rand",
  "rustls",
  "sha1",
+ "socket2",
  "thiserror",
  "tokio",
  "tokio-rustls",
  "tracing",
+ "windows-sys 0.61.2",
  "x509-parser",
 ]
 
